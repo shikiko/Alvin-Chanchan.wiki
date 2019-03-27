@@ -1,6 +1,5 @@
 # Download Github Desktop Application
-* Download Link
-* https://desktop.github.com/
+* Download Link: https://desktop.github.com/
 ### How to use 
 #### Sign in
 * Go to `File`, `Options` and sign in with your Github credentails
